@@ -1,0 +1,19 @@
+name: Attach updater manifest
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  attach-manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Upload latest.yml to release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload v1.0.10 latest.yml --repo "$GITHUB_REPOSITORY" --clobber
