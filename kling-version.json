@@ -1,0 +1,10 @@
+{
+  "app": "Kling",
+  "channel": "kling",
+  "version": "1.0.9",
+  "packageType": "portable-zip",
+  "url": "https://github.com/hao2510206/KlingApp-Releases/releases/download/v1.0.9/Kling-1.0.9-portable.zip",
+  "filename": "Kling-1.0.9-portable.zip",
+  "sha256": "BED84BA0C88929F0A60EDFE81E1525F56F0B2B4DE358E2706C50C6A14D06A590",
+  "notes": "Portable Kling app runtime 1.0.9. Personal accounts, sessions, logs, and backup artifacts are excluded."
+}
