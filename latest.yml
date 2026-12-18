@@ -1,0 +1,8 @@
+version: 1.0.10
+files:
+  - url: Kling-1.0.10-portable.zip
+    sha512: ZYy/xlBipB5C2HEfPLs/KHnGv5ZQyzojGTEJorbEYNMepHiE8z9xVhVsjRv1LGs0e9mOIXPJk0CE0xe8l+LBoQ==
+    size: 540614910
+path: Kling-1.0.10-portable.zip
+sha512: ZYy/xlBipB5C2HEfPLs/KHnGv5ZQyzojGTEJorbEYNMepHiE8z9xVhVsjRv1LGs0e9mOIXPJk0CE0xe8l+LBoQ==
+releaseDate: '2026-12-19T01:24:18.000Z'
